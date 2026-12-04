@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=25&duration=4000&pause=300&color=3E0417&center=true&width=1000&lines=Hi%2C+I%E2%80%99m+Saraa;+%E2%9C%A8+About+me+%E2%9C%A8;%F0%9F%93%9A+I+Study+AI+%26+Big+Data+Engineering;%F0%9F%8E%A7+I'm+passionate+about+music+and+art;%E2%99%9F%EF%B8%8F+I+like+reading+and+playing+chess;%E2%98%95+I+Cannot+function+without+coffee)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=35&duration=4000&pause=300&color=3356B0FF&center=true&width=1000&height=90&lines=Hi%2C+I%E2%80%99m+Saraa;+%E2%9C%A8+About+me+%E2%9C%A8;%F0%9F%93%9A+I+Study+AI+%26+Big+Data+Engineering;%F0%9F%8E%A7+I'm+passionate+about+music+and+art;%E2%99%9F%EF%B8%8F+I+like+reading+and+playing+chess;%E2%98%95+I+Cannot+function+without+coffee)](https://git.io/typing-svg)
 
 ## ⚡ Visit My Portfolio
 
